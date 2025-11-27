@@ -17,7 +17,7 @@ Built a Zepto-like online grocery delivery platform using Neo4j for my college p
   - Orders **PAID_WITH** Payments
   - Customers **WROTE** Reviews related to Products and Delivery Partners
     
-# Key Queries Implemented
+# Key Queries 
 
 - Retrieve all orders placed by a specific customer
 - List products contained in a particular order
@@ -27,7 +27,7 @@ Built a Zepto-like online grocery delivery platform using Neo4j for my college p
 - Track pending orders and their assigned delivery partners
 - Get reviews by a customer including the items and partners reviewed
 
-  # Full Report
+# Full Report
 [Online Grocery Delivery Database](Online-grocery-delivery-database.pdf)
 
 # What I Learned
